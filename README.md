@@ -4,6 +4,21 @@
 
 NeuroScope 3D is an AI-powered 3D brain tumor segmentation and visualization platform. It processes four MRI sequences (T1, T1c, T2, FLAIR), predicts tumor subregions using an 8:2 ensemble of SwinUNETR and nnU-Net ResEnc models, and provides interactive 3D visualization, volume measurements, and uncertainty estimation.
 
+## Screenshots
+
+![NeuroScope 3D showing the predicted tumor in 3D, linked MRI slices, and volume measurements](docs/screenshots/viewer.png)
+
+The 3D view and the axial, coronal, and sagittal slices show the same location. The panel on the right reports the predicted volume of each tumor region.
+
+<details>
+<summary>Compare the original MRI with the prediction and expert scores</summary>
+
+![Original contrast-enhanced T1 slice beside the model overlay, with Dice and sensitivity scores on the right](docs/screenshots/comparison.png)
+
+Both screenshots come from one [BraTS 2021](#dataset-credits--citations) case processed on CPU with the 8:2 ensemble. The expert mask was used only to score the prediction.
+
+</details>
+
 ## Features
 
 - **8:2 Hybrid Ensemble**: SwinUNETR (80%) + nnU-Net ResEnc M (20%) with probability-level fusion
